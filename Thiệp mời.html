@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thiệp Cưới Quang Anh & Hương Ly</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Playfair+Display:ital,wght@0,400;1,400&family=Be+Vietnam+Pro:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+    <style>
+        :root {
+            --primary-color: #6C3D21;
+            --bg-light: #FBF7F5;
+            --accent-color: #D69E7A;
+            --serif-font: 'Playfair Display', serif;
+        }
+        
+        body { font-family: 'Be Vietnam Pro', sans-serif; overflow-x: hidden; margin: 0; background-color: var(--bg-light); color: var(--primary-color); }
+        .font-pinyonScript { font-family: 'Pinyon Script', cursive !important; font-style: italic; }
+        .font-serif { font-family: var(--serif-font) !important; font-style: normal; }
+        
+        .rounded-t-full { border-radius: 9999px 9999px 0 0 !important; }
+        
+        #music-control {
+            position: fixed; bottom: 20px; left: 20px; z-index: 999;
+            background: var(--primary-color); width: 45px; height: 45px;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            cursor: pointer; color: white; box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+        .music-playing { animation: spin 4s linear infinite; }
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        .image-container { position: relative; width: 100%; max-width: 500px; height: 600px; }
+        .main-frame { position: absolute; top: 0; left: 0; width: 80%; height: 90%; border: 1px solid var(--primary-color); z-index: 10; overflow: hidden; }
+        .sub-frame { position: absolute; bottom: 5%; right: -10%; width: 55%; height: 55%; border: 1px solid var(--primary-color); z-index: 20; overflow: hidden; box-shadow: -5px -5px 15px rgba(0,0,0,0.1); }
+        .flower-decor-header { position: absolute; bottom: -35px; right: -20%; width: 190px; z-index: 30; pointer-events: none; }
+    </style>
+</head>
+<body>
+
+   <div id="music-control" onclick="toggleMusic()" class="fixed bottom-10 left-10 z-50 w-16 h-16 bg-[#6C3D21]/80 rounded-full flex items-center justify-center cursor-pointer shadow-lg border-2 border-white/50">
+        <svg id="music-icon" xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V5l12-2v13"></path>
+            <circle cx="6" cy="18" r="3"></circle>
+            <circle cx="18" cy="16" r="3"></circle>
+        </svg>
+      <audio id="bg-music" loop preload="auto">
+    <source src="https://www.dropbox.com/scl/fi/oezui2hr7exoy1vqjcmf3/EM-NG-I-DO-C-PH-C-x-911-x-KH-C-H-NG-OFFICIAL-MUSIC-VIDEO-VALENTINE-2023-mp3cut.net-1.mp3?rlkey=zeop789r4371hbv9flj10a360&st=u6hyzbur&dl=1" type="audio/mpeg">
+</audio>
+    </div>
+
+    <section class="relative bg-white overflow-hidden min-h-[600px] flex items-center">
+        <div class="w-full pb-10" style="background: var(--bg-light);">
+            <img class="absolute top-0 left-0 max-w-[200px] md:max-w-[327px] opacity-60" src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/7.png">
+            <div class="max-w-[1200px] mx-auto grid md:grid-cols-2 pt-10 pb-10 px-5 items-center">
+                <div class="flex flex-col items-center justify-center text-center mb-10 md:mb-0" data-aos="fade-right">
+                    <p class="uppercase tracking-widest text-xs md:text-sm mb-2" style="color: var(--primary-color);">Đám cưới chúng tôi</p>
+                    <h2 class="text-6xl md:text-8xl font-pinyonScript my-2">Quang Anh</h2>
+                    <span class="text-4xl font-pinyonScript">&</span>
+                    <h2 class="text-6xl md:text-8xl font-pinyonScript my-2">Hương Ly</h2>
+                    <div class="flex items-center space-x-6 text-4xl md:text-6xl font-serif mt-10">
+                        <span>29</span><div class="w-px h-12 bg-[#6C3D21]"></div>
+                        <span>03</span><div class="w-px h-12 bg-[#6C3D21]"></div>
+                        <span>2026</span>
+                    </div>
+                </div>
+                <div class="flex justify-center" data-aos="fade-left">
+                    <div class="image-container">
+                        <div class="main-frame rounded-t-full"><img class="w-full h-full object-cover" src="https://i.postimg.cc/VsqMLZm4/anh-1.jpg"></div>
+                        <div class="sub-frame rounded-t-full bg-white"><img class="w-full h-full object-cover" src="https://i.postimg.cc/s25f98nk/anh-2.jpg"></div>
+                        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" class="flower-decor-header">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 text-center bg-white px-5 relative overflow-hidden">
+        <img class="absolute top-0 left-0 max-w-[200px] opacity-80" src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/7.png">
+        <img class="absolute bottom-0 right-0 max-w-[200px] opacity-80 rotate-180" src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/7.png">
+
+        <div class="max-w-4xl mx-auto relative z-10">
+            <h2 class="text-4xl md:text-5xl font-pinyonScript mb-4" data-aos="fade-up">Trân trọng kính mời</h2>
+            <p class="text-sm md:text-base text-gray-500 font-serif italic mb-10" data-aos="fade-up">Sự hiện diện của bạn là niềm hạnh phúc lớn nhất của chúng mình!</p>
+            
+            <div class="mb-8" data-aos="zoom-in">
+    <p class="text-3xl md:text-4xl font-serif font-bold mb-6 text-[#D69E7A] tracking-wide flex items-center justify-center">
+        <span>10:00</span>
+        <span class="ml-4 md:ml-5">Chủ nhật</span>
+    </p>
+    
+    <div class="flex items-center justify-center space-x-6 text-4xl md:text-6xl font-serif text-[#6C3D21]">
+        <span>29</span>
+        <div class="w-px h-10 md:h-14 bg-[#D69E7A] opacity-50"></div>
+        <span>03</span>
+        <div class="w-px h-10 md:h-14 bg-[#D69E7A] opacity-50"></div>
+        <span>2026</span>
+    </div>
+</div>
+
+            <p class="text-lg md:text-2xl font-serif mb-12 px-4" data-aos="fade-up">
+                Tại: Thôn Chỉ Trung, xã Đông Tiền Hải, tỉnh Hưng Yên (Thái Bình cũ)
+            </p>
+
+            <div class="flex justify-center items-center space-x-2 md:space-x-4" data-aos="fade-up">
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 md:w-20 md:h-20 bg-[#FBF7F5] rounded-lg flex items-center justify-center shadow-sm">
+                        <span id="days" class="text-2xl md:text-3xl font-bold">00</span>
+                    </div>
+                    <span class="text-[10px] uppercase mt-2">Ngày</span>
+                </div>
+                <span class="text-2xl">:</span>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 md:w-20 md:h-20 bg-[#FBF7F5] rounded-lg flex items-center justify-center shadow-sm">
+                        <span id="hours" class="text-2xl md:text-3xl font-bold">00</span>
+                    </div>
+                    <span class="text-[10px] uppercase mt-2">Giờ</span>
+                </div>
+                <span class="text-2xl">:</span>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 md:w-20 md:h-20 bg-[#FBF7F5] rounded-lg flex items-center justify-center shadow-sm">
+                        <span id="minutes" class="text-2xl md:text-3xl font-bold">00</span>
+                    </div>
+                    <span class="text-[10px] uppercase mt-2">Phút</span>
+                </div>
+                <span class="text-2xl">:</span>
+                <div class="flex flex-col items-center">
+                    <div class="w-16 h-16 md:w-20 md:h-20 bg-[#FBF7F5] rounded-lg flex items-center justify-center shadow-sm">
+                        <span id="seconds" class="text-2xl md:text-3xl font-bold">00</span>
+                    </div>
+                    <span class="text-[10px] uppercase mt-2">Giây</span>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="py-24 md:py-32 overflow-hidden" style="background-color: #FBF7F5;">
+        <div class="max-w-7xl mx-auto px-5 relative">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 opacity-5 pointer-events-none hidden lg:block">
+                <span class="text-[12rem] font-serif tracking-[2rem] uppercase rotate-90 inline-block origin-left" style="color: #D69E7A;">GROOM</span>
+            </div>
+            <div class="absolute right-0 top-1/2 -translate-y-1/2 opacity-5 pointer-events-none hidden lg:block">
+                <span class="text-[12rem] font-serif tracking-[2rem] uppercase -rotate-90 inline-block origin-right" style="color: #D69E7A;">BRIDE</span>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-16 lg:gap-24 items-center relative z-10">
+                <div class="flex flex-col items-center text-center" data-aos="fade-right">
+                    <div class="relative mb-8 px-4">
+                        <div class="border-2 border-[#D69E7A] rounded-t-full overflow-hidden bg-white shadow-lg w-full max-w-[420px]">
+                             <img src="https://i.postimg.cc/zfD5KBgy/anh-3.jpg" 
+                                  class="w-full aspect-[3/4] object-cover block" alt="Chú rể">
+                        </div>
+                        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" 
+                             class="absolute -bottom-12 -left-6 w-40 z-20">
+                    </div>
+                    <p class="text-gray-600 font-serif italic text-2xl">Chú rể</p>
+                    <h3 class="text-7xl font-pinyonScript text-[#6C3D21] mt-3">Quang Anh</h3>
+                </div>
+
+                <div class="flex flex-col items-center text-center" data-aos="fade-left">
+                    <div class="relative mb-8 px-4">
+                        <div class="border-2 border-[#D69E7A] rounded-t-full overflow-hidden bg-white shadow-lg w-full max-w-[420px]">
+                             <img src="https://i.postimg.cc/zBPQLDCr/anh-4.jpg" 
+                                  class="w-full aspect-[3/4] object-cover block" alt="Cô dâu">
+                        </div>
+                        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" 
+                             class="absolute -bottom-12 -right-6 w-40 z-20 scale-x-[-1]">
+                    </div>
+                    <p class="text-gray-600 font-serif italic text-2xl">Cô dâu</p>
+                    <h3 class="text-7xl font-pinyonScript text-[#6C3D21] mt-3">Hương Ly</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="py-20 bg-white px-5">
+        <div class="text-center mb-12">
+            <h2 class="text-5xl font-pinyonScript text-[#9C4B27]" data-aos="fade-up">Album Hình Cưới</h2>
+        </div>
+        
+        <div class="max-w-7xl mx-auto" data-aos="fade-up">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/bNXhLLny/anh-5.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 1">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/RZdxSBDz/anh-6.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 2">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/Dw2RYNyN/anh-7.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 3">
+                </div>
+
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/cJzjC4M1/anh-8.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 4">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/pXvSpS89/anh-9.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 5">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/VNJGxPQ8/anh-10.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 6">
+                </div>
+
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/PJQ2WtZC/anh-11.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 7">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/rwmQ42wH/anh-12-24.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 8">
+                </div>
+                <div class="overflow-hidden rounded-lg shadow-md aspect-[3/4]">
+                    <img src="https://i.postimg.cc/ZRrcmTwr/anh-13-21.jpg" 
+                         class="w-full h-full object-cover hover:scale-105 transition duration-500" alt="Wedding Photo 9">
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="py-16 overflow-hidden relative" style="background-color: #F8F6F4;">
+    <div class="hidden md:block absolute -left-64 top-1/3 -rotate-90 text-[100px] font-prata opacity-10">
+    LOVE STORY
+</div>
+<div class="max-w-7xl mx-auto px-5 relative z-10">
+        <div class="text-center mb-12">
+            <h2 class="text-5xl md:text-6xl font-pinyonScript text-[#6C3D21] mb-4" data-aos="fade-up">Chuyện chúng mình</h2>
+            
+<div class="max-w-3xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+    <p class="font-pinyonScript text-lg md:text-x1000 text-[#6C3D21] leading-tight opacity-80 italic mx-auto max-w-[1000px]">
+        "Chúng tôi rất vui mừng được chia sẻ khoảnh khắc quan trọng nhất của cuộc đời mình với gia đình, bạn bè và những người thân yêu. Ngày cưới không chỉ là sự khởi đầu của hành trình mới mà còn là dịp để chúng tôi cùng các bạn tạo nên những kỷ niệm đáng nhớ."
+    </p>
+</div>
+        </div>
+
+       <div class="flex justify-center" data-aos="zoom-in">
+    <div class="relative w-full max-w-[800px]"> <div class="border-2 border-[#D69E7A] rounded-t-[200px] overflow-hidden bg-white shadow-xl">
+            <img src="https://i.postimg.cc/ZRrcmTwr/anh-13-21.jpg" 
+                 class="w-full aspect-[7/4] object-cover block" alt="Love Story Image">
+        </div>
+        
+        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" 
+     class="absolute -bottom-16 -right-16 w-60 z-20" 
+     style="transform: scaleX(-1) translateX(-20px);">
+    </div>
+</div>
+    </div>
+</section>
+<section class="py-20 bg-white px-5 overflow-hidden">
+    <div class="max-w-[1500px] mx-auto">
+        
+        <div class="text-center mb-16" data-aos="fade-up">
+            <h2 class="text-7xl font-pinyonScript text-[#6C3D21]">Cột mốc</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 justify-items-center">
+            
+            <div class="flex flex-col w-full max-w-[460px]" data-aos="fade-up">
+                <div class="bg-[#FDF5F5] rounded-t-[250px] w-full overflow-hidden shadow-sm flex flex-col min-h-[780px]">
+                    
+                    <div class="relative w-full aspect-square overflow-hidden">
+                        <img src="https://i.postimg.cc/N0tFVBr0/anh-12-24.jpg" 
+                             class="w-full h-full object-cover">
+                        
+                        <img src="ảnh hoa" 
+                             class="absolute -bottom-16 left-1/2 -translate-x-1/2 w-56 z-20">
+                    </div>
+
+                    <div class="mt-24 px-10 text-center flex-grow">
+                        <h3 class="text-5xl font-pinyonScript text-[#6C3D21] mb-6">Hẹn Ước Trọn Đời</h3>
+                        <p class="font-pinyonScript text-[18px] md:text-[20px] text-gray-500 leading-relaxed italic">
+                            "Mỗi lời chúc phúc và sự hiện diện của bạn trong ngày đặc biệt này chính là món quà vô giá với chúng tôi. Hãy cùng chúng tôi tận hưởng niềm vui, tiếng cười và sự ấm áp trong ngày hạnh phúc nhất này!"
+                        </p>
+                    </div>
+
+                    <div class="pb-6 text-center">
+                        <div class="flex items-center justify-center space-x-6 text-[#D69E7A] font-serif text-4xl opacity-50">
+                            <span>29</span><span class="opacity-30">|</span><span>03</span><span class="opacity-30">|</span><span>2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col w-full max-w-[460px]" data-aos="fade-up" data-aos-delay="100">
+                <div class="bg-[#FDF5F5] rounded-t-[250px] w-full overflow-hidden shadow-sm flex flex-col min-h-[780px]">
+                    <div class="relative w-full aspect-square overflow-hidden">
+                        <img src="https://i.postimg.cc/pLrML7bF/anh-23.jpg" class="w-full h-full object-cover">
+                        <img src="ảnh hoa" 
+                             class="absolute -bottom-16 left-1/2 -translate-x-1/2 w-56 z-20">
+                    </div>
+                    <div class="mt-24 px-10 text-center flex-grow">
+                        <h3 class="text-5xl font-pinyonScript text-[#6C3D21] mb-6">Hẹn Ước Trọn Đời</h3>
+                        <p class="font-pinyonScript text-[18px] md:text-[20px] text-gray-500 leading-relaxed italic">
+                            "Mỗi lời chúc phúc và sự hiện diện của bạn trong ngày đặc biệt này chính là món quà vô giá với chúng tôi. Hãy cùng chúng tôi tận hưởng niềm vui, tiếng cười và sự ấm áp trong ngày hạnh phúc nhất này!"
+                        </p>
+                    </div>
+                    <div class="pb-6 text-center">
+                        <div class="flex items-center justify-center space-x-6 text-[#D69E7A] font-serif text-4xl opacity-50">
+                            <span>29</span><span class="opacity-30">|</span><span>03</span><span class="opacity-30">|</span><span>2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex flex-col w-full max-w-[460px]" data-aos="fade-up" data-aos-delay="200">
+                <div class="bg-[#FDF5F5] rounded-t-[250px] w-full overflow-hidden shadow-sm flex flex-col min-h-[780px]">
+                    <div class="relative w-full aspect-square overflow-hidden">
+                        <img src="https://i.postimg.cc/C5SWTrsb/anh-22.jpg" class="w-full h-full object-cover">
+                        <img src="ảnh hoa" 
+                             class="absolute -bottom-16 left-1/2 -translate-x-1/2 w-56 z-20">
+                    </div>
+                    <div class="mt-24 px-10 text-center flex-grow">
+                        <h3 class="text-5xl font-pinyonScript text-[#6C3D21] mb-6">Hẹn Ước Trọn Đời</h3>
+                        <p class="font-pinyonScript text-[18px] md:text-[20px] text-gray-500 leading-relaxed italic">
+                            "Mỗi lời chúc phúc và sự hiện diện của bạn trong ngày đặc biệt này chính là món quà vô giá với chúng tôi. Hãy cùng chúng tôi tận hưởng niềm vui, tiếng cười và sự ấm áp trong ngày hạnh phúc nhất này!"
+                        </p>
+                    </div>
+                    <div class="pb-6 text-center">
+                        <div class="flex items-center justify-center space-x-6 text-[#D69E7A] font-serif text-4xl opacity-50">
+                            <span>29</span><span class="opacity-30">|</span><span>03</span><span class="opacity-30">|</span><span>2026</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<section class="py-16 bg-[#FAF7F2] relative overflow-hidden">
+    <div class="absolute top-0 left-0 opacity-60 pointer-events-none z-0">
+        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" class="w-56 transform -rotate-45 -translate-x-12 -translate-y-12">
+    </div>
+
+    <div class="max-w-[1300px] mx-auto px-5 relative z-10">
+        <div class="text-center mb-16">
+            <h2 class="text-7xl md:text-8xl font-pinyonScript text-[#6C3D21]">Sự kiện</h2>
+        </div>
+
+        <div class="relative">
+            
+            <div class="hidden md:block absolute top-[188px] left-0 w-full h-[1.5px] bg-[#A64B2A]/40 z-0"></div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8 relative z-10">
+                
+                <div class="flex flex-col items-center text-center group">
+                    <div class="h-36 flex items-center justify-center mb-6">
+                        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/eventIcon1.png" class="w-32 h-32 object-contain transition-transform group-hover:scale-110 duration-300">
+                    </div>
+                    <div class="bg-[#FAF7F2] px-2 py-1">
+                        <div class="bg-[#A64B2A] text-white px-12 py-4 rounded-full text-2xl font-serif shadow-lg uppercase tracking-widest">
+                            Ăn Hỏi
+                        </div>
+                    </div>
+                    <div class="space-y-4 mt-8">
+                        <p class="text-3xl font-serif text-[#6C3D21]">07:00 — 29 | 03 | 2026</p>
+                        <p class="text-gray-600 text-lg italic leading-relaxed">Thôn Phú Nhiêu, xã Vật Lại,<br>TP Hà Nội</p>
+                        <div class="flex gap-3 justify-center pt-5">
+                            <a href="#" class="bg-[#A64B2A] text-white px-8 py-3 rounded text-sm font-bold uppercase shadow-sm hover:opacity-90 transition-opacity">Chỉ đường</a>
+                            <a href="#" class="bg-[#F3D5C0] text-[#A64B2A] px-8 py-3 rounded text-sm font-bold uppercase shadow-sm hover:opacity-90 transition-opacity">Thêm vào lịch</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center text-center group">
+                    <div class="h-36 flex items-center justify-center mb-6">
+                        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/eventIcon2.png" class="w-36 h-32 object-contain transition-transform group-hover:scale-110 duration-300">
+                    </div>
+                    <div class="bg-[#FAF7F2] px-2 py-1">
+                        <div class="bg-[#A64B2A] text-white px-12 py-4 rounded-full text-2xl font-serif shadow-lg uppercase tracking-widest">
+                            Đón Dâu
+                        </div>
+                    </div>
+                    <div class="space-y-4 mt-8">
+                        <p class="text-3xl font-serif text-[#6C3D21]">08:00 — 29 | 03 | 2026</p>
+                        <p class="text-gray-600 text-lg italic leading-relaxed">Thôn Phú Nhiêu, xã Vật Lại,<br>TP Hà Nội</p>
+                        <div class="flex gap-3 justify-center pt-5">
+                            <a href="#" class="bg-[#A64B2A] text-white px-8 py-3 rounded text-sm font-bold uppercase shadow-sm hover:opacity-90 transition-opacity">Chỉ đường</a>
+                            <a href="#" class="bg-[#F3D5C0] text-[#A64B2A] px-8 py-3 rounded text-sm font-bold uppercase shadow-sm hover:opacity-90 transition-opacity">Thêm vào lịch</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex flex-col items-center text-center group">
+                    <div class="h-36 flex items-center justify-center mb-6">
+                        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/eventIcon3.png" class="w-32 h-32 object-contain transition-transform group-hover:scale-110 duration-300">
+                    </div>
+                    <div class="bg-[#FAF7F2] px-2 py-1">
+                        <div class="bg-[#A64B2A] text-white px-12 py-4 rounded-full text-2xl font-serif shadow-lg uppercase tracking-widest">
+                            Tiệc Cưới
+                        </div>
+                    </div>
+                    <div class="space-y-4 mt-8">
+                        <p class="text-3xl font-serif text-[#6C3D21]">12:00 — 29 | 03 | 2026</p>
+                        <p class="text-gray-600 text-lg italic leading-relaxed">Thôn Chỉ Trung, xã Đông Tiền Hải,<br>Hưng Yên</p>
+                        <div class="flex gap-3 justify-center pt-5">
+                            <a href="#" class="bg-[#A64B2A] text-white px-8 py-3 rounded text-sm font-bold uppercase shadow-sm hover:opacity-90 transition-opacity">Chỉ đường</a>
+                            <a href="#" class="bg-[#F3D5C0] text-[#A64B2A] px-8 py-3 rounded text-sm font-bold uppercase shadow-sm hover:opacity-90 transition-opacity">Thêm vào lịch</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="absolute bottom-0 right-0 opacity-40 pointer-events-none z-0">
+            <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" class="w-80 transform rotate-12 translate-x-10 translate-y-10">
+        </div>
+    </div>
+</section>
+
+
+
+<section class="w-full relative overflow-hidden z-20" 
+     style="background: linear-gradient(
+        to bottom, 
+        #FFFFFF 0px, #FFFFFF 20px, 
+        #FAF7F2 100px, #FAF7F2 10%
+     );">
+    <script src="https://cdn.tailwindcss.com"></script>
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+  .font-pinyonScript { font-family: 'Pinyon Script', cursive; }
+</style>
+    <div class="absolute top-[45%] left-0 w-full h-[300px] bg-white -translate-y-1/2 z-0"></div>
+
+    <div class="relative z-10 max-w-[1200px] mx-auto px-9 pt-32 pb-20">
+        <div class="flex flex-col md:flex-row items-end justify-center gap-6 md:gap-4 w-full">
+            
+            <div class="flex-1 w-full flex flex-row items-center justify-end md:pr-10 space-x-4 pb-10">
+                <div class="text-right text-[#6C3D21]">
+                    <h3 class="text-2xl md:text-3xl font-pinyonScript mb-4">Mừng cưới đến chú rể</h3>
+                    <p class="font-bold text-sm md:text-base uppercase">VP Bank</p>
+                    <p class="text-xl md:text-2xl font-bold tracking-widest">235100363</p>
+                </div>
+                <div class="w-20 h-20 md:w-28 md:h-28 bg-white p-1 border border-gray-100 shadow-sm flex-shrink-0">
+                    <img src="https://i.postimg.cc/WzzwkM2n/z7557882657808-19b08b99497ac0c7fd7ca5af7ba28e20.jpg" class="w-full h-full object-contain">
+                </div>
+            </div>
+
+            <div class="relative flex-shrink-0 z-20 mx-4">
+                <div class="w-64 h-[340px] md:w-[350px] md:h-[480px] rounded-t-full border-[0px] border-[#6C3D21] bg-white shadow-2xl">
+                    <div class="w-full h-full rounded-t-full overflow-hidden">
+                        <img src="https://i.postimg.cc/vHj35Sx6/anh-25.jpg" class="w-full h-full object-cover">
+                    </div>
+                </div>
+            </div>
+
+            <div class="flex-1 w-full flex flex-row items-center justify-start md:pl-10 space-x-4 pb-10">
+                <div class="w-20 h-20 md:w-28 md:h-28 bg-white p-1 border border-gray-100 shadow-sm flex-shrink-0">
+                    <img src="https://i.postimg.cc/zvQSSVB6/z7557886993068-1b3626b9e568b6e45329f90bc251cc6c.jpg" class="w-full h-full object-contain">
+                </div>
+                <div class="text-left text-[#6C3D21]">
+                    <h3 class="text-2xl md:text-3xl font-pinyonScript mb-4">Mừng cưới đến cô dâu</h3>
+                    <p class="font-bold text-sm md:text-base uppercase">Sacombank</p>
+                    <p class="text-xl md:text-2xl font-bold tracking-widest">020818845431</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="text-center mt-60 relative z-30">
+            <h2 class="text-7xl md:text-9xl font-pinyonScript text-[#6C3D21] leading-none">Mừng cưới</h2>
+            <p class="mt-4 text-[#6C3D21]/80 italic text-sm md:text-lg max-w-2xl mx-auto px-4">
+                Nếu có thể, bạn hãy tới tham dự đám cưới, chung vui và mừng cưới trực tiếp cho chúng mình nhé ^^.
+            </p>
+        </div>
+    </div>
+
+    <div class="absolute top-[45%] left-0 -translate-y-1/2 w-48 md:w-72 pointer-events-none z-10">
+        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" class="w-full h-auto opacity-90 transform -translate-x-12">
+    </div>
+    <div class="absolute top-[45%] right-0 -translate-y-1/2 w-48 md:w-72 pointer-events-none z-10">
+        <img src="https://thiepcuoi.cloud/assets/images/templates/sangtrong/img/04.png" class="w-full h-auto opacity-90 transform translate-x-12 -scale-x-100">
+    </div>
+    
+</section>
+
+
+
+
+
+
+
+    <section class="py-20 bg-[#FBF7F5] text-center px-5">
+        <div class="max-w-2xl mx-auto bg-white p-8 md:p-12 rounded-3xl border border-[#D69E7A]">
+            <h2 class="text-4xl font-pinyonScript mb-4 text-[#6C3D21]">Xác nhận tham dự</h2>
+            <form class="space-y-4">
+                <input type="text" placeholder="Họ và tên khách mời" class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none focus:border-[#6C3D21]">
+                <select class="w-full p-3 border border-gray-300 rounded-lg focus:outline-none bg-white">
+                    <option>Sẽ tham dự</option>
+                    <option>Rất tiếc không thể đến</option>
+                </select>
+                <textarea placeholder="Lời chúc gửi tới đôi bạn trẻ..." class="w-full p-3 border border-gray-300 rounded-lg h-32 focus:outline-none"></textarea>
+                <button type="button" onclick="Swal.fire('Cảm ơn!', 'Phản hồi của bạn đã được gửi.', 'success')" class="bg-[#6C3D21] text-white px-10 py-3 rounded-full uppercase tracking-widest text-sm hover:bg-[#9C4B27] transition">Gửi đi</button>
+            </form>
+        </div>
+    </section>
+
+    <footer class="py-10 text-center text-gray-400 text-xs uppercase tracking-widest bg-white">
+        Quang Anh ❤️ Hương Ly | 29.03.2026
+    </footer>
+	 <footer class="py-100 text-center text-gray-400 text-xs uppercase tracking-widest bg-white">
+
+		Lời chúc của bạn có thể nhắn gửi trực tiếp cho chúng tôi
+    </footer>
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+    AOS.init({ duration: 1000, once: true });
+
+    // Cấu hình đếm ngược đến ngày 29/03/2026
+    const weddingDate = new Date("March 29, 2026 10:00:00").getTime();
+    function updateCountdown() {
+        const now = new Date().getTime();
+        const distance = weddingDate - now;
+        if (distance < 0) return;
+        document.getElementById("days").innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
+        document.getElementById("hours").innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        document.getElementById("minutes").innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        document.getElementById("seconds").innerText = Math.floor((distance % (1000 * 60)) / 1000);
+    }
+    setInterval(updateCountdown, 1000);
+    updateCountdown();
+
+    let isPlaying = false;
+    const music = document.getElementById("bg-music");
+    const musicControl = document.getElementById("music-control");
+
+    // Hàm điều khiển bật/tắt khi nhấn vào nút nhạc
+    function toggleMusic() {
+        if (isPlaying) {
+            music.pause();
+            musicControl.classList.remove("music-playing");
+        } else {
+            music.play().catch(e => console.log("Lỗi:", e));
+            musicControl.classList.add("music-playing");
+        }
+        isPlaying = !isPlaying;
+    }
+
+    // TÍNH NĂNG MỚI: Chạm bất kỳ đâu trên màn hình để nhạc tự phát
+    document.addEventListener('click', function() {
+        if (!isPlaying) {
+            music.play().then(() => {
+                isPlaying = true;
+                musicControl.classList.add("music-playing");
+            }).catch(e => console.log("Trình duyệt chặn phát:", e));
+        }
+    }, { once: true }); // Chạy 1 lần duy nhất khi có tương tác đầu tiên
+</script>
+
+</body>
+</html>
